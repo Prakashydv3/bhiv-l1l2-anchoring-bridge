@@ -1,0 +1,15 @@
+# Binaries
+*.exe
+*.out
+*.bin
+
+# Runtime-generated anchor ledger
+anchor-client/anchors.json
+
+# Node data
+node-operations/node-data/
+node-operations/*.log
+
+# OS
+.DS_Store
+Thumbs.db
